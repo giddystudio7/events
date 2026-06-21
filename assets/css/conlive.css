@@ -57,7 +57,7 @@
   --conlive-special-font: "Caveat", cursive;
   --conlive-text: #636363;
   --conlive-text-rgb: 99, 99, 99;
-  --conlive-base: #ff3538;
+  --conlive-base: rgb(212, 175, 55);
   --conlive-base-rgb: 255, 53, 56;
   --conlive-gray: #A3A3A3;
   --conlive-gray-rgb: 163, 163, 163;
@@ -2750,7 +2750,7 @@ One Line To Left */
   align-items: center;
   justify-content: space-between;
   position: relative;
-  background-color: var(--conlive-base, #ff3538);
+  background-color: var(--conlive-base, #ebff35);
   border-radius: 0px 500px 500px 0px;
 }
 @media (max-width: 991px) {
